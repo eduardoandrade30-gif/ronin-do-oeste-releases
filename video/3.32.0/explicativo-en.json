@@ -1,0 +1,41 @@
+{
+ "lingua": "en",
+ "duracao_musica": 46.896,
+ "quadros": 1406,
+ "abertura": 4.0,
+ "blocos": [
+  [
+   "katana",
+   4.0,
+   11.0
+  ],
+  [
+   "revolver",
+   11.0,
+   18.0
+  ],
+  [
+   "aparo",
+   18.0,
+   25.0
+  ],
+  [
+   "chefe",
+   25.0,
+   32.8
+  ],
+  [
+   "telas",
+   32.8,
+   39.8
+  ]
+ ],
+ "encerramento": [
+  39.8,
+  46.9
+ ],
+ "fade_musica": [
+  0.5,
+  3.0
+ ]
+}
