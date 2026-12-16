@@ -1,0 +1,7 @@
+Western Ronin 2: The Path of the Broken Blade — ícone 3.32.0
+Ronin de perfil com kasa (chapéu de palha) e lâmina quebrada, sobre um sol vermelho. Sem texto.
+Gerado por código (gera-icone.py, Pillow), sem arte de terceiros.
+web/      favicon 16/32/192, apple-touch-icon 180, og:image 512 e tamanhos 48/64
+android/  res/mipmap-*/ic_launcher.png, ic_launcher_round.png e adaptativo (ic_launcher_foreground.png + ic_launcher_background.png, 108dp)
+play/     ícone de loja 512×512
+icone-ronin-1024.png  original em 1024×1024
